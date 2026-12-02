@@ -1,5 +1,77 @@
 [
   {
+    "id": "news-1dae0am",
+    "t": "2026-12-02T15:30:00",
+    "type": "news",
+    "auto": true,
+    "title": "Five NHL teams off to unsustainably cold starts in 2026-27",
+    "body": "",
+    "src": "Daily Faceoff",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMVoyVV9wQjN6bU5jUklRUV9aT2pBU2VNOXdvOTlTamdWUTVVX0RaN25zbEN0VkxxOVU4R3BHZ1FuQWVoT1J4WEJmV1BJS0xvOEhINWNOYkI4dEZWMEdoSjY4YllpeFlhcVRMZ25yVmdTM0pDMGJoZnBzNEt5Sld1aS10SGpQTU1TZTE0aE9NX25tUXJMZnViQktiRWpZdmJzbDJqSnpiT1JaOUF0MzJJQzBqMGpTSXkzV0hxbVpnZw?oc=5"
+  },
+  {
+    "id": "news-ep1rb7",
+    "t": "2026-12-02T13:24:00",
+    "type": "news",
+    "auto": true,
+    "title": "Red Wings & Kraken Discussing Edvinsson 'Side Trade'",
+    "body": "",
+    "src": "NHL Trade Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQklBZUNNUThEZXg4Ymt4RDRUSjBBelNETkNPRFdxRUwzZkxCUURMT2hhSGFKejVzR3c4R3pXMEU4dEJFS21nTDJNSlNJY29MOHp2eWhkaGFjM3hTMDIzOUFfeFEzTVpSYVlnclNleUROdDl3aWQ4alJXb3JIZ2dNbkJoVThtakE?oc=5"
+  },
+  {
+    "id": "news-ii2w77",
+    "t": "2026-12-02T12:46:00",
+    "type": "trade",
+    "auto": true,
+    "title": "Sabres Looking To Make Trade With Maple Leafs & Flyers",
+    "body": "",
+    "src": "NHL Trade Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUFlpNThyTk5uYjZPdW9rUGZtRlZVZWhVWW90RkdEaEM1REx1QlpydWpvU2J4dUJ4d28tSVBfMm9TcmkzeVVzRjRGMG82MVBsbVY2YUszZWlvbDQzYWp6ZEhFSkI1bWsyN3lmQmpHczdzeFdtLVFid1Blb2NrLVVSMW15Zm9NMFJlcEZkQzFPM19CZ1dKbFJxbjczVWlEM1YyaUNJ?oc=5"
+  },
+  {
+    "id": "news-ka45u9",
+    "t": "2026-12-01T22:01:21",
+    "type": "news",
+    "auto": true,
+    "title": "Penguins Activate Bryan Rust; Andrei Kuzmenko Clears Waivers",
+    "body": "",
+    "src": "Pro Hockey Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb04xdWtKUllvNHY4UTBzVWhzS0RFNW1UQ1E3UmQwVmhOY2NGQjBLbWpsZW9sWUd0c0pjNjNiVEtMUkFsZVZlRVRVd25hVTZ6bThuU19BdEdiLVVUUGR2NVdyLVY4d1g1LXo2dWIwQXJWTE4zRUVpNzc0dFpLOGhSVjRURVF6MmhqdDByWGZaNWthNHdDVFNWcDc1ZDlidXVycWFCcEZWWjZNUQ?oc=5"
+  },
+  {
+    "id": "news-pdbivz",
+    "t": "2026-12-01T20:59:00",
+    "type": "news",
+    "auto": true,
+    "title": "Report: Red Wings Could Flip Sam Montembeault To Division Rival",
+    "body": "",
+    "src": "NHL Trade Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS3pnNjNqXzVVR2g3V09Uay1OdHBCWTk2RGRqdFhiaWMxOHZWYTNtb2xobEhncVM2VnVOR2J5MGh5TmNnUUl5NkJ2QUdORzRSaThxVzRMbHk0QlNXUFZNdzRzNGFDejlEdGNSdGdMT1pGVzNyc0xBZFRRZVQ3TW41TVFHcTRHU1VhWS1VM2pKTFBKQVE?oc=5"
+  },
+  {
+    "id": "news-qjh7pj",
+    "t": "2026-12-01T20:51:00",
+    "type": "rumor",
+    "auto": true,
+    "title": "Report: Flyers In Serious Trade Talks With 2 Teams",
+    "body": "",
+    "src": "NHL Trade Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRTBJQkhBRmhfSV9lRG5nX2lhY0pHcjR6Wkp6YjBkb3FtdUF5TnlxbUExN1VrRGJGbjVPTkxqcW4xN3RJSkMtcDN3UkdVdmsyQXR2X3dDUFF6MEplclpxTkp5NzN1ZE1fZFpKQllTYjEtWFU5UGJTZ3ExSWdya043TURKZzkwYU8tdEw3T0VUTE9paGVjVFZTZg?oc=5"
+  },
+  {
     "id": "news-zm0fc2",
     "t": "2026-12-01T19:05:50",
     "type": "signing",
@@ -120,6 +192,18 @@
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWEEzaGo0MXpZd1k2ZEloTG15SU5UT0tVYlMtWHRULXVKUU8tVWE1M0M1STJlUGp3OWNoVUdmaW4tQS1OSWV0OV9Xdk5TYjFoYXl5dllmdDZnUmROSWxGZ0Nqd1FGVTUySlpHa3lxb1k5WHdQQ2RzUEFaamRUOEZBUFc2Y29NX1A4d1pyekg0UHlYVm01XzRzZ1kwTGZvRzJ0cGlwb1Z4Y0Q5MENFTkYwLTZTWkpRV2YtWk1oQQ?oc=5"
   },
   {
+    "id": "news-1yvfuge",
+    "t": "2026-12-01T03:08:27",
+    "type": "news",
+    "auto": true,
+    "title": "Red Wings Bracing For Edvinsson Trade Ahead Of Signing Deadline",
+    "body": "",
+    "src": "Pro Hockey Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX2x4dC0xWFFXQ0xHUFY4X0tLclg3akd1Q0E2T00yUHdXcTlsQW55TVV4N3hYeG5WZGZobVpMX254UjhETlI5WlA3MGRXRVZMbm0xUGRRQnVXVFZMejAtMV9SZnpudUJudXhmMlk4TWRMSUMzMWZIR3ZqX190OGVNdENHQTNBZ29reDFldGdnY0tEbFN4aWxiSGtWWWxuNnAzVHNpUnR3LWNaemN0?oc=5"
+  },
+  {
     "id": "news-1bilbmv",
     "t": "2026-12-01T02:23:00",
     "type": "news",
@@ -202,6 +286,18 @@
     "out": "",
     "players": [],
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWHhKbTZIUUJyYVRPd1pIZG5QRnVHM3JsaTJFU1UyeGp1eWRWQlZucGVXUHVrTlphY2NVRy1ZWEkxU1VCV0RKWGdPS05hdFpVNG1VOFlGcU0xclZwTUZERkhmd1NDb2p4ZkQ4ejV3dGRxUmdSSkV0MzZ2VW1xVHMyVUstMHl1Zw?oc=5"
+  },
+  {
+    "id": "news-10zwwjs",
+    "t": "2026-11-30T21:33:42",
+    "type": "news",
+    "auto": true,
+    "title": "Canadiens Activate Ivan Demidov From IR",
+    "body": "",
+    "src": "Pro Hockey Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQempPcnZDcExseVdLbjhlMFJrdGxwVEpSeS1RdWJVRGc5OVRpY3JyVldySWlUMElRRGppRGVhOVNiZVZxWmFzaFFvZDI5MTNWRWdWRWxCTFdRY0JQWm5Xb0RUNUtFU1pBM3czT1BXWTZxQ0FJcUQ4UUM4MmRhenYzOTZCNVMtV0FqVWNQUGo0WQ?oc=5"
   },
   {
     "id": "news-1666vu2",
@@ -288,6 +384,18 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4waGxkTW82QzVFY1cwTkRvby1GVXpoZGFuSEdycHNTaVljVnpFQ2EwYW5RSDZtWEU4R3NRZy1qOGJHYzRVNjF0eXdMQUcyc21KWlhHek1tVnJwWjZEeVRUZkwyTUVVMzFwdVM2WjUyX1VCcmlRNTlmRHV4bENBdw?oc=5"
   },
   {
+    "id": "news-1h5yobz",
+    "t": "2026-11-30T16:00:05",
+    "type": "news",
+    "auto": true,
+    "title": "Capitals Place Jakob Chychrun On IR; Recall Justin Holl",
+    "body": "",
+    "src": "Pro Hockey Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdEtES2hndVYtZnFmM19MRXRnb2ZyMk8wOVBIdXNNajl1aEQzb21NRmdKbXV6ak9aV19faUo5b0FsbDBjdDB6bXQ5dWJPVUQ3STZ5OFV5NjZQVmtzQ0luRzU3bW9xSlFYWHJWNzhhYjRKdTQ5RkNJVjgydVByaGJOWFAyWU9LSzFNVWVuTEZxaGJaWjB3NUpsck1tVl9haWNL?oc=5"
+  },
+  {
     "id": "news-1t37k5n",
     "t": "2026-11-30T14:35:11",
     "type": "rumor",
@@ -324,6 +432,30 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMDRiWjJTOFdvWlVGVXJiNDZOOUhjenVHc1ZzcW9RVWMzaTFZM0NpWlZHSXp2TldIUHhqWnJWdDJRYTdOR002dGZhQ2RHRjhoSlFMUEZwTGJzN29NMkxnYU1TczFoQ1NTYVlFZUtIb0hOUGNnUzloM2RiT3g2WkF5RDhGeHd3OFlyZ3RGb0UtV1ZCN2IxbXIw?oc=5"
   },
   {
+    "id": "news-1scj57g",
+    "t": "2026-11-30T08:00:00",
+    "type": "news",
+    "auto": true,
+    "title": "Montreal Canadiens NHL Line Combinations",
+    "body": "",
+    "src": "Daily Faceoff",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94dThTWmdZUjRYYnUtNG02cGdpRHJnRlRvdUM5M2lTLTRZb2djSmVRcVJCV0VyODVxWlA0TXVTOUZmenhXSF9sTGQyWEFTZGZ3bHprNGctYzJaeklsanhYLWVzM3ZlQjBFLUI4M0xNOVQxRHFyTzY3NHhhbUc?oc=5"
+  },
+  {
+    "id": "news-11a1ce7",
+    "t": "2026-11-30T08:00:00",
+    "type": "news",
+    "auto": true,
+    "title": "Chicago Blackhawks NHL Line Combinations",
+    "body": "",
+    "src": "Daily Faceoff",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WS2llSUVMSGh0blg1b2hNVm92bVFHdjVBb3pTby1GVWpOTFlPcmZmZXNBZFliYmZsZTE5b0FTbmRKcmEtb3pnSlVzdzEwWjhZUW4yYjdCa3dGU2xIR3RVTkZGTC1KOVRiYkw0bWVjd1hmSnhLZ2dvd0VQUTI?oc=5"
+  },
+  {
     "id": "news-9ec9ky",
     "t": "2026-11-30T03:54:55",
     "type": "news",
@@ -346,138 +478,6 @@
     "out": "",
     "players": [],
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa2RWM0RBNzRTd19wWVZQS3BmOXZ5MWk1ODlMam9QR21fLWhOalRkUGVlaHhnYkNWZHNrZ0c5WVBxaTJzdk9CZV9rd2JtNXVJYW9RX0dVZWtqTndZVUFVV3BZVC1seTA3UTVVcksyeEtON1JqR1dXS216SHZ4MWtwY1AyS0hPdw?oc=5"
-  },
-  {
-    "id": "news-z3prpx",
-    "t": "2026-11-30T00:52:48",
-    "type": "news",
-    "auto": true,
-    "title": "What Could Utah, Carolina & Anaheim Offer in the Simon Edvinsson Sweepstakes",
-    "body": "",
-    "src": "Inside The Rink",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkd3SjBjNURZTlRUZ2t0dnZGekpsRTdGcVNabUU3YnVFRE5uNUY5VnlhS044QkRpQXZyZU84S2VBdS1Tb0YtRmhrXzdGY25UVkVIRzdjQm5VbmtvODRmUXF1V29lbVFDdno2dXdnSGVxQWhPR1BxdjJIbGxkRFlHTmJxRURHaXBtWldvMm0zSXFEX1JPNWo5VzNLZkJWcjhGdVE?oc=5"
-  },
-  {
-    "id": "news-1fat0ae",
-    "t": "2026-11-30T00:30:37",
-    "type": "news",
-    "auto": true,
-    "title": "East Notes: Demidov, Rakell, Lindholm",
-    "body": "",
-    "src": "Pro Hockey Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSkZGZS1HeG9ZYVc0WWx3c1RZRzk5UTJ5ZmNySFhVQ01wMW5ncldRalJUOXVYWWJFd2lpU1dDa19zTWRqNExTajZ4a2p0bXh2NmJsQ0J4a1VJdXlxbG5pN2I3eUdOMENVenY2cGRWai1qeWxLZ1Rwd0RpMUd1c0lHWk44eS1CQQ?oc=5"
-  },
-  {
-    "id": "news-fccbmz",
-    "t": "2026-11-29T23:30:26",
-    "type": "news",
-    "auto": true,
-    "title": "Blues Reassign Nathan Walker",
-    "body": "",
-    "src": "Pro Hockey Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xVVN4N0otcTFGZXZWOTFxRjBWYmpSZklQd3BuYlB2S3NoRFBncU0wWTBDam9FN3phdExYUExnUUQ4Rkxic0FoYmlnM3BWVmdnS21CSlJab0k4bnZoTXdoY0xnQ1Fqbk5MRXJnMTFKQVFTYUFHLXZ3MnRSbjJldw?oc=5"
-  },
-  {
-    "id": "news-lw3ihb",
-    "t": "2026-11-29T22:17:27",
-    "type": "news",
-    "auto": true,
-    "title": "November 30 \u2013 Game Notes at New York Rangers",
-    "body": "",
-    "src": "CANES PR",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvdlB5TW5rZ2dPUTZVTmRVb2xPalpsdEx2b0tITkR4eFhmZ0tyQjNUQ0lfb1UyX2lNcEJLX3J0V1JYQU8tQzR0SGpXVTdaTmVoU2kxUjVyWThEN1E2QU1qYl9SLXFWZlNDRFVrN1Y1eEltVGtWTjJQb1ozRW4zb00?oc=5"
-  },
-  {
-    "id": "news-oa4m8p",
-    "t": "2026-11-29T21:30:09",
-    "type": "news",
-    "auto": true,
-    "title": "Bruins Activate James Hagens; Reassign Michael Eyssimont",
-    "body": "",
-    "src": "Pro Hockey Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdFZFVVlySXJDTE5TbXNfYW83YW1sazAyd1hIQUE5cUxOOTltMHZrOHB0bDlTX2xnWl94dGJuRGRvNGhvdmVhaHdJbF9Qc2tYSm5tZkxORnhpdzlMb28tbm4wakVSRlc5UDRmZ3NKV2JtWF9JQnJndFBWNkFfMjA5SC1zVUd4RUxoVXFGSmxsR1NjOFZnVGZmQy1wcGNZOTFTQmc?oc=5"
-  },
-  {
-    "id": "news-3fucik",
-    "t": "2026-11-29T20:35:00",
-    "type": "news",
-    "auto": true,
-    "title": "Big Change Behind Bench For Blue Jackets",
-    "body": "",
-    "src": "NHL Trade Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmtoZkc2eGhIS2Q2WF8xMmVySXpwaXJqWlVERndwclZ3Q3lUMGN5V0ozaEJYMnBFSzJaRHZCWU1rNnh3STNFV1dpSXY3UDZKa0lrTjVTZHl0MDVYSExGdU1rU05oMFRKaTdhYUtKM0RSLW9JRFFLZzBYZzd5aThkakFQUWw0c1h0MEo4?oc=5"
-  },
-  {
-    "id": "news-1ib10fe",
-    "t": "2026-11-29T19:32:39",
-    "type": "news",
-    "auto": true,
-    "title": "Central Notes: Sergachev, Morrissey, Taylor",
-    "body": "",
-    "src": "Pro Hockey Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUVlVFJGZU9JX1hqMHZPb0hEV2dUTERWQUx5cERlczhfNzBEY05tbmVsZWV6V1FWbGsySUJnWV8xMEF2WDFuQllBcGNCWnNMaWVjSHFDay1pZTl6b3h0bUVmU3pyaW9lWmk3TUR2TmRaM244c3MyWG56WmppNU5MamZlQ3RISV9UYndlcEpn?oc=5"
-  },
-  {
-    "id": "news-7414q",
-    "t": "2026-11-29T18:44:00",
-    "type": "news",
-    "auto": true,
-    "title": "Minnesota Wild NHL Line Combinations",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSTnZnQW1vNlM4eUtEY3hVYV9MNzVXWFI4TEUxZXYwckVIcS1NbHRraVNtS3AyME1FVkppc21laVAyQWdCc0YtUXRtSkVWeS00VDcta2x3ak80azl3bVlGVXJpYUd2TTVDU3ZXNlhKVEZmSnJYVDhn?oc=5"
-  },
-  {
-    "id": "news-1ecn9ah",
-    "t": "2026-11-29T17:32:00",
-    "type": "rumor",
-    "auto": true,
-    "title": "Wild Have Surprising Backup Trade Target If Evgeni Malkin Deal Fails",
-    "body": "",
-    "src": "NHL Trade Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPamFST3lEakZ5X1Q3a2FTeUEwQXJpYzQ2Y3V6RHdYOVpQaE5DaXlISFR0My14blI1S0dOYWxTUVYySTd5VWNmcHU1ZjdGa3MwbDEzeE1VMnJreFJBVy1md1Q4X1hHcEItTVB0dk9CV211U0xBSFY3dEF6Q09LUDZsUnhHVmVyS1A0aGFxY1JnWEhHc3c?oc=5"
-  },
-  {
-    "id": "news-37rmc",
-    "t": "2026-11-29T16:20:00",
-    "type": "news",
-    "auto": true,
-    "title": "Blue Jackets coach Rick Bowness to miss time with health issue",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWUZmcXZwQV9zUmsxUXJITlhtSGVLQjNPM3NfVHpFYVkyMUJoSkpFeW05MnkzYjU5QlNWckJ1blV2QnRGQ2ppOGkxczNVYWhDTlFrRnNfN0lSbTVwLWc2SnVaUUZDTU94bmtBYUgybHBaLTdpQ0ppS1NHeDJLOGk1ZVlIcllOaUxOeXJSNWlXLUpEanRzOGJXb1B3X1QzbkU4VHJ1R2hpUnZhT2hHQVdWTmliVQ?oc=5"
-  },
-  {
-    "id": "news-1peajiw",
-    "t": "2026-11-29T15:41:36",
-    "type": "news",
-    "auto": true,
-    "title": "Kraken\u2019s Berkly Catton, Bobby McMann Sustain Injuries",
-    "body": "",
-    "src": "Pro Hockey Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNzJkRjlsOUY5RnJuRnlzdXJTcGRhNHRQakJrcW03MENqQlk5MGdZVW9RdnlKdXByZFpXamZuYnZhMWxsMDFOekNDQUtNZHlBWThQeEZvUXVXS1o3WEcyY3JUQzQ0bFIyeDlQRERxVnhfbDhhNXpRZWp4ZnQwR1UzZGFMUXZPMGJnN3RnMG4xdExFWDZaMENOUGhIa3U?oc=5"
   },
   {
     "id": "auto-rem-8476422-20261114",
