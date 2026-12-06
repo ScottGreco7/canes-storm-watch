@@ -1,5 +1,65 @@
 [
   {
+    "id": "news-1o9106v",
+    "t": "2026-12-06T04:10:00",
+    "type": "news",
+    "auto": true,
+    "title": "The Hurricanes secure a milestone for Brind'Amour with an overtime win over Toronto",
+    "body": "",
+    "src": "Cardiac Cane",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFc1dlBKRkRzNGxrUnRuejFXZ3pQZ2R3UEU1NTlDOUgzQ3J5RXhJY29mVDZEcmhPdXQxRHAwYWk4T0tId3pmVWY3Uks1YTVkNmUzQWxzR0NkTTNaaEJ3Q005cTdqQk9CN3NpRkMzR25JQkhWQmtRVDBrUGktcDFoaDNBeldybWdFY0RXZC0tRWR2OFhCaV8wZG5OV2d4bjg?oc=5"
+  },
+  {
+    "id": "news-1wuaw4k",
+    "t": "2026-12-06T03:50:10",
+    "type": "news",
+    "auto": true,
+    "title": "Hurricanes\u2019 Brind\u2019Amour becomes fastest NHL coach to reach 400 wins",
+    "body": "",
+    "src": "Daily Faceoff",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT0RGZG1iY1l1MWhiRV9sY0VWY2VCX3g4djBZQ2RpLWlTX19RSTNERDUzZndhRWc5ZkxESTZ0MGQwczR4OFpNenphbzQ5XzktNnZMN3o3Wm9BNTh1QUxQVmFfc0t0QTFHbGY1aHRUN0d6Q3AxSnR5ZjBHeDdNd0N5eGJ5WkhtS3dKa3JYVVJSZ3NPTGFTUWxraE43Z2MwWHVrMHBDSVdn?oc=5"
+  },
+  {
+    "id": "news-17p350s",
+    "t": "2026-12-06T03:35:00",
+    "type": "news",
+    "auto": true,
+    "title": "Hurricanes come back to beat Maple Leafs, scoring Rod Brind\u2019Amour\u2019s 400th win",
+    "body": "",
+    "src": "Canes Country",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcTFOTk5CNGhBaHBOa3VmUS03ZldIb0FLeUw3MnUxLWlhQl9LdTNsZ0N2ckJ4b2hGNkVLdUpRbld6dXotOTZPYkRLYzVVUzRsNXc2YWRLMDBTVi1aanZHdzdpanlrVE9meU1xWFEwblVkeUhOa1ZJRkI3R29QLVREazhOWlJhc3JiYTJJRTQydWtuaHhfb1ZHbjlvYTF1SU96aUJxVFpnUmtnOWdNUEJpa2dWZ3dxQkY2aVk5U25sTXRKTk5VT0N5SjRDUzFFRmdYT25CUE5ZelFzNVM2bWtUUDRUdw?oc=5"
+  },
+  {
+    "id": "news-1wnmxsz",
+    "t": "2026-12-05T23:47:16",
+    "type": "news",
+    "auto": true,
+    "title": "Leafs\u2019 Gavin McKenna out vs. Hurricanes with upper-body injury",
+    "body": "",
+    "src": "Daily Faceoff",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY1EzTmNpT1BqTG1QTnpMbG1FaU5ieTFqa2IzQlFhRVJicXVvUUpFdUYwLXEyMlRTenE1NzdjeldranVSOEhRcEhxTFNXcFRSbFIycnRSZFptendvSFViMDZxQy03Z3ByamNQcTZMLWhWUTBGc1dvXy1jbmp5VGRqaW5Sckt3RzBVbFRCdWNNYkpzbkJ3YS12S2Y4MHVOd2FWMzlEQ3RubnRfNGpEMHZv?oc=5"
+  },
+  {
+    "id": "news-1kzrqkg",
+    "t": "2026-12-05T21:25:00",
+    "type": "rumor",
+    "auto": true,
+    "title": "Jets Place Trade Acquisition Lyubushkin On Waivers",
+    "body": "",
+    "src": "NHL Trade Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM1BIV3NfamZRQzM1bHQ0a21LREZHeHNLNGxmYWdqNzUtTEtHM0V1MlNSak0zZUVNbjdtRVR0VllEZ3Vib3prR2Fsa1NGdE0xb0dkRmFoeDZQTHRkYUUxZUZ1aHgySkFISE51RzdSWGZCb29CUVVhaVFSZ2xEMnpMZ2ZTaUtHMmNQUFE?oc=5"
+  },
+  {
     "id": "news-1udghtk",
     "t": "2026-12-05T19:31:15",
     "type": "rumor",
@@ -10,6 +70,18 @@
     "out": "",
     "players": [],
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMkxOQUtrSjg4MFpQRmFzTDVlNUx6WlQ3cG5POWF5QW9lS2Jkb1VVVGIteUp5RVNuSUliSE9seVpkNEJqUnlvV29lZThydTJCLURrVjRWUV9qUC1hcGR3LWloTnd6X1NyMVV0TlZlTVIyYkhjYWVvNzRuMllrSEVfWUkySkNrN3Rt?oc=5"
+  },
+  {
+    "id": "news-7a2mk6",
+    "t": "2026-12-05T17:56:00",
+    "type": "news",
+    "auto": true,
+    "title": "Detroit Red Wings NHL Line Combinations",
+    "body": "",
+    "src": "Daily Faceoff",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02Wkx3ZWhYUUY4c3F0Y3FWc1cxN1JRODRtaWhoWnJKZkkwR1d1YXg2bDREOEVSTGtHVjlIUGlpWDNDTEg0RDNuNXh6VG1PaWlhWk53Qm5Kcng3c0ZjUFRNR05JZkdqclYtS3N4YVVDek5TU21QWWtGcExKQQ?oc=5"
   },
   {
     "id": "news-12vxg1a",
@@ -36,6 +108,30 @@
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZmxoS1JOLUFkVE9GY21hN3R0QjFubExZV0lMbDhrLUhlRUt4UnRhbkJWSDBWX1RLbW9iUUE4RXNmUDctMUM4T2VDZzhQbjY0R0xLanpQZWpHOV9sOXA2QmY2WXBxalhRNFF4SjBoQTFVek5xZS1tcUpiSC1pZmR3X2V5WGFxN2w2Z2ItRmtidjFUSEdvTU4yS0h3QVIwV28?oc=5"
   },
   {
+    "id": "news-1rokr2k",
+    "t": "2026-12-05T11:31:34",
+    "type": "news",
+    "auto": true,
+    "title": "One player for every NHL team to target as a potential trade candidate - The Athletic",
+    "body": "",
+    "src": "The New York Times",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTmRXVmNRSHFRZ2pnZXJocWl0NHl0RkhScFBjS25Xd0ZYYjE4Z19SWmRFWXN2bXdmS0dfMkZCX3hob1RlQjA0d0gxSFBaTmhmZHZFRVREV2dpU0dYTFR4MXdvdnJDMTlLZDdrODIyZjF3ZEFkUHFaNmNZY25FVWJkU0VOeXN5djVHMW9qUHl1UEViTEU?oc=5"
+  },
+  {
+    "id": "news-d974e3",
+    "t": "2026-12-05T11:00:02",
+    "type": "news",
+    "auto": true,
+    "title": "Bruins urged to trade for struggling $38 million center amid Elias Lindholm injury",
+    "body": "",
+    "src": "Causeway Crowd",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWUN3SmwzU2JPV2ZDZ3lGUlZNSVoyZnRaejRkd0NRaVRVVkdwcWRTTEtCLW45aTNQcjhjc1RLZlhNN2dnT05nR1pETGtlenVtWU9vc004NFUxZlhGOUc2Y0F6SkhHemlfSGVnUkN6MGhXWnpCd0VCQ0kydEQ5UlRCOHA4ZFRzX05UdGtsVnAzNXRUWnRvSHFsRTBGcHh5YS1xZWRZWUZoUGctREE?oc=5"
+  },
+  {
     "id": "news-bgl2va",
     "t": "2026-12-05T03:42:51",
     "type": "news",
@@ -58,6 +154,18 @@
     "out": "",
     "players": [],
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOenV5RWxjb09zSFcydkQ4ZlhIUGVEblU4LTZYbi16REpGVFI0MC1FSlFnV0FIUzNyZkJ5Nm5FN0JIT1g5NWt1RjV3Q3dDWi10Nk1zM2Vxb0tYbmMtLS0xSHlHeVFrYnhGaUZfMkZnTUptNE1xUGlFTjhLbzViSVIyT1hLWVlzZmZkYkZLTFVfaGJkNnhVN2F3NFJ4aXN3QTZt?oc=5"
+  },
+  {
+    "id": "news-1oq4k9n",
+    "t": "2026-12-05T00:28:09",
+    "type": "news",
+    "auto": true,
+    "title": "Carolina Hurricanes end up on wrong end of controversial calls against Columbus Blue Jackets",
+    "body": "",
+    "src": "99.9 The Fan",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRU8zckVNYWhFZzV3UC1LaDdseXpaam5XcVNvdmlFWlhZRUNJUE45UDRlZmlvcldOMkxYTWttTk5VaVdXeVpYWDdtQ3RiMWpES2tPYndoWEs2eHhjM0JlZEwwbFBYbWlHR1FwdjVyVTBmLU9yV2NSVnNlc1hkMl93UWFsZVdza25TVmJyYzdUenZzWnhEVkRVNFY1clBHQnEyQ21TeGo4ZDJQajI2Undfb2hoRUg?oc=5"
   },
   {
     "id": "news-vjdxbt",
@@ -370,114 +478,6 @@
     "out": "",
     "players": [],
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMEpHTm8zZUxOdUp1bnB4b1JMQ2dYeVR6Zl9ieVEyZXFrU2ZwREpxMjhuVWE2ek9jWkV0Wml0OUhYZmhSUUFuZlNnb2hjMURxRlVYOEc5MThSVVFIcjVKeXJoZDF3d1hlRHJjcGpsVDZuZmh0X2JBSkpueEtiZV81NEJDN1V6V3djaTVxZmNvdFd0TjFTNHVYc1MtQ1pSYzdIVnQ5TDQtdWpnblFrcVpjbE5zN3FvY21oVkxjd0EwQTU0MkJxUWFVT0ZoSEZtQkd5Vk9pY1d5NA?oc=5"
-  },
-  {
-    "id": "news-omst46",
-    "t": "2026-12-03T23:14:00",
-    "type": "news",
-    "auto": true,
-    "title": "Blackhawks Place Kevin Korchinski On Trade Block",
-    "body": "",
-    "src": "NHL Trade Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOVo2Nko0eWs1ZVhMaGtURG1JeHhva3cwZXlqVE1fZF83S3UtNENhdTZheUdwRUs1OVkwOW5OcHpJR1NvZmRQbEZyQUxDSndLUmJOaVFZaFdRR0lOQ2FJN0JValpuVzVuay1wUi0xUnZYeDhFYnZkX2FHdEtNaUVRd1NhRmdTdw?oc=5"
-  },
-  {
-    "id": "news-ggqoj",
-    "t": "2026-12-03T23:00:52",
-    "type": "news",
-    "auto": true,
-    "title": "Golden Knights Recall Alexander Holtz",
-    "body": "",
-    "src": "Pro Hockey Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzZ2TUVNdXNWNFBTekVaMWtZTy1aWXphYzU1UWxFRThBeGpXbGJwdWFjRFJHTFJaWFdxSnV1QXdnelRTZEZqZWtZR1NaOW1LYVM5M3hlcXROOTR1V3R0TmNoQUs1NFVUWnBhdE1UZ3JrM05YYTBZdHFQQVBQcnBfcVNyZnhMZVVlUENpbA?oc=5"
-  },
-  {
-    "id": "news-1ic9p37",
-    "t": "2026-12-03T22:23:00",
-    "type": "rumor",
-    "auto": true,
-    "title": "Report: Minnesota Wild Have Trade Interest In Evgeni Malkin",
-    "body": "",
-    "src": "NHL Trade Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRHlRSUtSV2hLTVp1RmxLQUtyWlN1VEk5bXpiTVB1NlExV2dSLWhTazVJNkdHWTdsQzdjN2FkdUpQUEF0VzBMXzJuc0JrNjA0WDNGS2JvWmg2LWdIZmE2Ym5ZXzZsRG5CLUZYOEFlOENrOXJPcnRYTVg2YUdyVmsxag?oc=5"
-  },
-  {
-    "id": "news-1029bwd",
-    "t": "2026-12-03T21:34:20",
-    "type": "news",
-    "auto": true,
-    "title": "Carolina Hurricanes Game Schedule for December 07, 2026",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBId2x5OVJhTkZYYUpnTTlNbFFhWWtOSGFzVUhodHhMQl9jWjJHMngxUmYteHEzTVBwdFZaMElBNXFaVVNORzNNRWxnOTZFV25HczdFVEUzSkRwOGtVbHJJcUVvLVpkb2pmdUY3VVFNMG5rd1Vlb2E1dXVDWGluTVU?oc=5"
-  },
-  {
-    "id": "news-1smpn8m",
-    "t": "2026-12-03T21:32:39",
-    "type": "news",
-    "auto": true,
-    "title": "Carolina Hurricanes Game Schedule for November 30, 2026",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CMWhPN3JodnZkTEx4MTAwMHU3cXR4MTQzMlQwUFF6MmpYM1JBX1RJTl9EMWZVMHgxeTl4NFl1OE5YRzd3bmYxVzN4WW5kNUFKN1VnS2RCcGp0ekk0VzhTNTRaeXJIaWU0YlQwczVXWXhlQlk5OUw4MnpTWXRnREk?oc=5"
-  },
-  {
-    "id": "news-pccrnk",
-    "t": "2026-12-03T21:00:04",
-    "type": "news",
-    "auto": true,
-    "title": "Wild Activate Quinn Hughes; Place Danila Yurov On IR",
-    "body": "",
-    "src": "Pro Hockey Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTm02amdNWEk4M2hmLVdzOXc5VmFjT2tnamR0OVpkb013X0FESU5ZSVU2T0dZRXdSMUxEVkV2eWlqVTlQZGN6OVBXVzhHUmsyM25xYTE4Q0lqNF95WWhBYThoSENWVDloaFVENmJIcmFwREFCNjBnVTFsR2hpYUtoNExyUFlXcE9qcDdJQV9PVzZTRkdQNnVjeDRuZXU?oc=5"
-  },
-  {
-    "id": "news-dtocy",
-    "t": "2026-12-03T20:31:57",
-    "type": "news",
-    "auto": true,
-    "title": "Canadiens\u2019 Lucas Condotta Clears Waivers",
-    "body": "",
-    "src": "Pro Hockey Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeEtqaHhrbnFuNDB0dWE3RGdJekZlSWQyMXRaYkpubnJLQ3R1RkNqRjF6UmFlS2NQRzFGQkxBczNpazg1SlVPck4xOVJsN0o0eDE3OFpLLTVSVldWX3gwbkNxNnpmN3dkVE1kb2dHcDF2aXZZa3ZsN3lUbTdVejJIcHF2bnF1NC1BM1JmR29vbw?oc=5"
-  },
-  {
-    "id": "news-1k481uh",
-    "t": "2026-12-03T19:08:46",
-    "type": "news",
-    "auto": true,
-    "title": "Wild\u2019s Quinn Hughes to return against Kings after six-game absence",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSHV6MDJmdjhEbWJlUXBjU1V4TUwwZTdlXzJ6SlFKdVhfMUs3VGpqOTctSDJzS3h5eDZLcEpxbUgyd3Z2a2ZVbjBiXzNkdkFrRkl6SFZXS0R4cHlsQUdfcXRQWjM2a2xCUWRHWFRIeWxvdzZ1el95UXZJTXFYWTQ2TWJjXzNHM2g4cXZlUFgtbUl2TWpWTER6ek1abzg5YXZHQzJyNnZ6bjVjUnRSenVpY05KVUR1VGtCZmN3?oc=5"
-  },
-  {
-    "id": "news-5w537o",
-    "t": "2026-12-03T19:00:47",
-    "type": "news",
-    "auto": true,
-    "title": "Metro Notes: Hurricanes, Mayfield, Blidh",
-    "body": "",
-    "src": "Pro Hockey Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWVM1UWxQZm1Vd0dFNVd5d1VVWmE3ZzVqY2ZPSF9uQXFZLUR0WkNuUWF2SHhUcUl3UFBiRG9xNnNyY2w4YWJISzZnSjRnNjlvMVB0NXRZWndsYW9Lc080eHhPUlJkV0JncE92RGhOM0cta19ycFNzOXhFSlNXS1B0ODJNMnlTZm9SVHc?oc=5"
   },
   {
     "id": "auto-rem-8476422-20261114",
