@@ -1,5 +1,77 @@
 [
   {
+    "id": "news-odwy3w",
+    "t": "2026-12-11T22:00:00",
+    "type": "news",
+    "auto": true,
+    "title": "Will the playoff format change when expansion happens?",
+    "body": "",
+    "src": "Daily Faceoff",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaHdBc2dQSjZSSF91N0ZsQkRnTGFNYUNfUEh6cjdYdllraVlZUHNvX0JXTzBVRDhxdW1uM0JoaGFMVXJZcThycXhEa0ZZZ2hYMlFZYkYxVzNfeW1oMzB2TG9hQWczc05mRmZQemh3YUM5d0c5c2VnQ3BqbGtRaVBYcFRBZzV6UzNmLU4xTWhaWjhTMnoxU3FCYVNB?oc=5"
+  },
+  {
+    "id": "news-91jxx9",
+    "t": "2026-12-11T17:25:31",
+    "type": "news",
+    "auto": true,
+    "title": "Hurricanes Interested in Erik Karlsson, and What About the Golden Knights and Nikita Kucherov in the Offseason?",
+    "body": "",
+    "src": "NHLRumors.com",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQb0YxSFJpWWwtWlB4RnVLMlh1bEo0WV92dk15dU1JTC1UaDRrYjNjYW12MzA3U3o5dEh4VWI5OTcyaXRJcDlabTROWkl2TnhlRE1ZSldLR05OU3pJeDhOQ3BSOGdiYXVIcmtaU1JpUzlNQTNsUFpqVjlpaTlWUV9EZGprdnJBSHNqVWZWSkZfVjFySHZhX2t2VG1wYlpHdks4Znh1a0dJU0NHQVpyUWNWMWw2eVdvUmxLY0ZLa182TndSYmVOSmptcl9WNlJqTUp1dHBWVXM5b01KQ2_SAeABQVVfeXFMTnpWeVhyYkdPbVBGRlM1aTNIME5VLXU2QWg3d2k1YTlXeFZmaDBwc05zQmZNcjhpbkx4cnpCSDdSUGkxcFdmX2ZxbEtZN3NZMUljZnBiTmRQNkJLbkkwcXZBRVc2OXFrNEI2UjVEejlWZEl2NU9hRnVVUTZVbFk1MUtFd19KNzZiM3I5enBDVmVUd1pRU0xmX3NuRUlGcTY3b3NVU1o1YXYtamZ5RDJVSmx0YWk0a1MwZm1RaXZKUTRIc1dGVFNJeHJqXzNnYmprNWdYSmMtMmY3SnpCaC04YnQ?oc=5"
+  },
+  {
+    "id": "news-dmf2xi",
+    "t": "2026-12-11T14:13:28",
+    "type": "news",
+    "auto": true,
+    "title": "Friday night features another New York clash as the Hurricanes welcome the Islanders",
+    "body": "",
+    "src": "Cardiac Cane",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3dfWGxJTVR0X0ZZLXBnSGNrMEZXWmZ3MTAweGVweGpGUG5sSFFCaGY1YWRlaXVXTkxTa3A3cWpqZk5wMzd6Q2MyOENhamduT29CQUZLb1hPOFVjeDhVcmlUcG5YX093VlBpbGxUMTIyVWJtT0tCQ2cwUUQzc0dOeGhXVWZzelMxOU1NR0lIdkhHM3JyWE1CS180dVk1QQ?oc=5"
+  },
+  {
+    "id": "news-1fhb84p",
+    "t": "2026-12-11T14:00:00",
+    "type": "rumor",
+    "auto": true,
+    "title": "2027 World Junior Preview: Sweden\u2019s pursuit of repeat gold won\u2019t come easy",
+    "body": "",
+    "src": "Daily Faceoff",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYkdkc3o4NWN6VzJLV2J4VUpyYmhZaHFnbThVNUJHWGNsZklsU1hCOHhxOHlmRWZISklPajZwWU16dEZtbE13dnZKMnlrdjdZdUhfeVZUdkQ3TmRXczh1UnJXODJkazdfeHhkeVBsb1Nub0drOVpUdlF3aVZNLVFFVG9MX0pBVGdSNURYUUdJTFl2a1Q5b3BlX1lqS3gyNnJGbDNxUnZrdG5KRzU1YUxvOUVyRWFwZGlDSFAzS1ZkZTI5SHlFeWlKcWdn?oc=5"
+  },
+  {
+    "id": "news-1i1cqqq",
+    "t": "2026-12-11T12:25:00",
+    "type": "news",
+    "auto": true,
+    "title": "Islanders Coach Admits Organization Mishandled Young Forward",
+    "body": "",
+    "src": "NHL Trade Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTmtQbWx2ZVU4ZENpU1hGbFdaNndILVFkNV91X016d0x2dTF6Y1BmN1NwNHdvYjdia0o0b1ZMOU5Ld0dTNGhLaDYxbWU4STZDbnJDTkNVcXFkQ1JCTHJ5anAtZEV0M3pVVEljdFB3Rm9nQW1QbzJOc3pJR0FWWTZLTVJtRG5oUkRjU3pEMTBhbExaZms1QUhv?oc=5"
+  },
+  {
+    "id": "news-x6sbh2",
+    "t": "2026-12-11T01:18:17",
+    "type": "news",
+    "auto": true,
+    "title": "The Adam Gold Show LIVE - 12/10/26 | Carolina Hurricanes | Carolina Panthers | Wake Forest",
+    "body": "",
+    "src": "99.9 The Fan",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhR3dPU2JHT2picmY1WmxEbF8tT0U5TVZwNUVoY0JqdkZET3JjUm5HZHNMVW5uZ21CVEkzVi1BUkw1aXpUb0hhRkJyYmI3Tnc?oc=5"
+  },
+  {
     "id": "news-5nha09",
     "t": "2026-12-11T01:11:31",
     "type": "news",
@@ -22,6 +94,18 @@
     "out": "",
     "players": [],
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVU55SzgtdHVpRi1CcFdEd1NWX0JEWDBCNzhyNE1fbDQza2EwUXg1S2h0V1Z0d2x5NnJCWEtOV0EzQWF0SW5ua1JMQ1VjY0twRHJVVzJPQU9MYnBQLTgtbzFOa1JDblFqMFBMbGVPRExGSmd1ai1BZ1oxV2oyNmtIclNn?oc=5"
+  },
+  {
+    "id": "news-5v1gd8",
+    "t": "2026-12-10T22:21:00",
+    "type": "rumor",
+    "auto": true,
+    "title": "Mammoth Linked To Division Rival For Goalie Upgrade",
+    "body": "",
+    "src": "NHL Trade Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYkZoVlRpb1hxU0llS1pNZjZJaWJOVWFCV3hfMml0UUIzbGNwT2c2LTVKRTZGRlRiMXJaYWQzWEdEQkRhTGllaUo0aVFtQk55UGxYMzIwSnloRjVETjVUV3VrOGxGbTktN2JwTW1KTWxiakpaZUdpRXoyMWpvSGE1M2lBalFMZw?oc=5"
   },
   {
     "id": "news-x50abu",
@@ -394,90 +478,6 @@
     "out": "",
     "players": [],
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN2czUzFYRmRkZ0hkTXF6a0VtU1N4N1Uxc25LVXBvbzdQeC0zTm92QVN4YmczOWh5Z2tsQ1pQdzZMZnBoaHNEUUtQTXZtUTVBckxrUmNvSmJmNXJjUXl5ekVjV2FqMEhGSDdyd0lVSzZJMHI4QlFEYV9JaC1oNFBER3AxbnVQU0d3T3lEWGo5ZWtrMGJZcDIzblBUSUQ2TEp2RGw3Z2h5X0g?oc=5"
-  },
-  {
-    "id": "news-7414q",
-    "t": "2026-12-08T17:48:00",
-    "type": "news",
-    "auto": true,
-    "title": "Minnesota Wild NHL Line Combinations",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSTnZnQW1vNlM4eUtEY3hVYV9MNzVXWFI4TEUxZXYwckVIcS1NbHRraVNtS3AyME1FVkppc21laVAyQWdCc0YtUXRtSkVWeS00VDcta2x3ak80azl3bVlGVXJpYUd2TTVDU3ZXNlhKVEZmSnJYVDhn?oc=5"
-  },
-  {
-    "id": "news-1tw08vb",
-    "t": "2026-12-08T17:38:54",
-    "type": "news",
-    "auto": true,
-    "title": "Carolina Hurricanes host NY Rangers for first time this season; Heisman finalists announced",
-    "body": "",
-    "src": "99.9 The Fan",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWpiU0V3eGtrTm1YQk9nNHgzVHdlWklzVFZMcGQ2UDRKemJ0OGdGOEdUUVNBVHV4UmVMaG9XQnc3Z0pMR2l0elQzT1NkeFFuWUc2aWxhVHF5SHIyckkxUG5IaG4zU09URWRIOFpmVFQ5NlAtaVEzbFRsSjlEaWFyc3pxZFVZQXZBMU03QU5iekFUQUFPR2lZVjZyWTd2NUxrNE5tT2hXejRmQXR1N0VGanpGM24?oc=5"
-  },
-  {
-    "id": "news-kdmqdp",
-    "t": "2026-12-08T17:09:00",
-    "type": "news",
-    "auto": true,
-    "title": "Maple Leafs Place Gavin McKenna On IR",
-    "body": "",
-    "src": "NHL Trade Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVEUzUUJvS1pXazZsZEtQamVLTThMRXB1bV9EajVmX201UXVMckhJVGJvbkMxVnlDdW45LXU3SGxkZUpOX3M5R3gtb3VZN0ZONllLbk5MMkhuLXF5S1BQUzliZHRkd1oteXlCalBvaWtpc2hlcGJxaFFEa0RZbGQ5emdNN3NxTEk?oc=5"
-  },
-  {
-    "id": "news-uqheir",
-    "t": "2026-12-08T15:47:00",
-    "type": "news",
-    "auto": true,
-    "title": "Pittsburgh Penguins NHL Line Combinations",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3RERXZU9NQmt1Q3pPSDFqTzllc0E3MEdPXzVyV3VSQU9mMkV4b1BOcXBNLW5iakNKSTM1Mm5rZXZXbkgtUmFGTG5ZYVIzUFdxeHJZZ2tDSkhSUUEtRWpiT0JPOWZwenFjdFhTeXl3NmVsQS1yVlRXOTdOd2xFQQ?oc=5"
-  },
-  {
-    "id": "news-gmzzu6",
-    "t": "2026-12-08T15:33:13",
-    "type": "news",
-    "auto": true,
-    "title": "Leafs place Gavin McKenna on injured reserve",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSXhrUDlWMlhnSVZ3ZWVsQTlGa0dqRXMtQzlsNFBjbENlVGswYXpxSDdLM1pqaDV6VElBanA2QXd3Q25jdzdraXJDTTBGR01KZDN2NnRic0o2bzVQSVU3VHdRMXJGR1U3VFItQ0hMUXF0RkVEZG9MT1k4aUd3Y1F6dEdRc1pPM0xPRXJENGh1ZGpLWm9xck12bF9oeFBqMERRTmtRZU0zSXl3dzZldC1yMjVtSTNud0JaX3NuelhLXzNCSW9B?oc=5"
-  },
-  {
-    "id": "news-ktk4sp",
-    "t": "2026-12-08T14:41:43",
-    "type": "news",
-    "auto": true,
-    "title": "Finally changing venues, the Hurricanes seek continued success against the Rangers",
-    "body": "",
-    "src": "Cardiac Cane",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXF2a2pNVzdFX1hFRVJtSldIVzhNdk5rLU1lRVlta0xQc1N4ZEpjOEJlVTMxMk9RX2NjMGtGNVd2cldTaVZTdU9XaXhKSzJCSWRnT1hGZlFfai02X182SHRBOGlWTHZYbGw4REpMU0I4TkdhWGlVcFo0bnY4S3VGY0QyQVI4MmMzRnhmdFRkUHY4bFZGQTAyS3BnU0trdw?oc=5"
-  },
-  {
-    "id": "news-8tqkfc",
-    "t": "2026-12-08T14:27:00",
-    "type": "news",
-    "auto": true,
-    "title": "NHL power rankings: Red Wings crater amid fallout from Edvinsson offer sheet",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOemJ4SkNCMi1CVGUtOUNiQkstTWpoR3F1U1Z2UHVESVpiTVpaaG9TOFBvYkYyTGtDZ2ZuWHQxVW91cEVzMURMbnlwVmM2V1BEQkxaalVzYzJNY2hJMlZFbXYzWFppdjZ0UnByMnZKTmRvRzk2Skl0dFR2TE1zVnl3M0FybnB4YVI4dFVtRGhnbWc2WWVMUXVmaElFWW5YajRqRlBjczhqZ2RRbVhhYzJkWWtHdENNVmxkRnFtRl93?oc=5"
   },
   {
     "id": "auto-rem-8476422-20261114",
