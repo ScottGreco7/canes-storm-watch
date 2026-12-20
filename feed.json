@@ -132,6 +132,18 @@
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY05BUXpwSTM2UVlhWE84WXpyMjJZYVYyZmNXRlZJbWVheXZvcm5VSzJsTzVJU0lGdFRNUlpZWmdMUlB0T3RTNElmRXZvMU5WVlYwbnV1eXZjdy0wWGNKMkJTNWVOdy1mRzhqT1R3dVZCVmc2dDRMMnQ4WEhPa2dPYmxDTGxWblZLOVU3VGlHQWY3REZhLUZRM2Q3cmZjbEZVSnNLaVZFOTM?oc=5"
   },
   {
+    "id": "news-1orr261",
+    "t": "2026-12-19T00:21:00",
+    "type": "news",
+    "auto": true,
+    "title": "No Hurricane has scored more goals in their only season in Raleigh than Jack Roslovic",
+    "body": "",
+    "src": "Cardiac Cane",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLTJnRHdkcXplRlFLOThEUjZWZ2NuWHhORjRMWXhNNVQ5dnFJUzE3ajFabmwyN3VuSk01b0xtc3ZVYzNYQmRsR0NDcDZZVjktYjZOSlc4Z3BpRkJ0aWtoRkcxSmQ0SVE2UHhUbmRPVkVaN2dJUEhpWEFRYzhZQlZTQTRWUDJMUDF5SFgwWmtRMnBKUE16T2FfalJGTWltV0ZLbmk0NXdB?oc=5"
+  },
+  {
     "id": "news-6omx8p",
     "t": "2026-12-18T23:24:00",
     "type": "news",
@@ -190,6 +202,18 @@
     "out": "",
     "players": [],
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWnNsZzVkS1RpUGl0cm5qbE5mVFlrMW8yeDBMTzRLRFJZSFc3MjlBalZfVC1rY2FneHBJcDhYWUZnQ2RwcWpTR2dfc2xOZE9ZTUNOZ2IxeDJyM3h4dWJwVkFPSUdUQmdfVXNYQjl4QmxSV2hIMDNjaFd1QV96ak9MYzBPRGJIbWN1?oc=5"
+  },
+  {
+    "id": "news-oqw902",
+    "t": "2026-12-18T19:09:00",
+    "type": "news",
+    "auto": true,
+    "title": "Which teams could look to add before holiday trade freeze?",
+    "body": "",
+    "src": "Daily Faceoff",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaXYxcFZUd0Z5MnFPYzNhcXllZDlRN1UwT2xfa1c5MUFKZFRUdFlnd3cwLTV3d2l0ZnNsYXU2dmVPTHkxaW82YVBmUUpqcFdMNnNyR0FkcjVqOVdOTlZfSlZ6bjBjZC1WeUxqRmVEVGFEYUtVZHN5T2d1STRWTkhNNkNGaExxVFhFUnc5eVJ1WW1OWXVYNHh3V1RrU094encwbjVnT1RzU1B1ZHZZeXdFVE1SUHJQQ2VNUVQzcUFUVjZmRGtreVBWWXliWC1JcENTaVNSYkFabU5tSnYx?oc=5"
   },
   {
     "id": "news-1wa77am",
@@ -454,30 +478,6 @@
     "out": "",
     "players": [],
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5veldPVktpNmNtZnhjYmNMbFZFU3FDTWw1czRuWlBIWEhaT00yNEQzNFJiYW1GS1huNzFmZUt2Ykx6VWR6ZHBBajhwU0l2ZFQ5dlJqMVF2ejdKbTlHRDNQYXU5bVhvdk1FdklLX0VSNWdOeGJJMTlpelZUUQ?oc=5"
-  },
-  {
-    "id": "news-153gmga",
-    "t": "2026-12-17T21:40:00",
-    "type": "news",
-    "auto": true,
-    "title": "Ryan Hartman Apologizes For His Nylander Slander During Maple Leafs Game",
-    "body": "",
-    "src": "NHL Trade Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNeFV0X0NHUnV2S2taLS10SWVxVUxBSVFJd3RrdjdMNGRiX2NVd2hGMlNwSmdzTnRsc1RJV1RNeGZOR1JDV2NhNTZUYUJ5ZlZCdzVZbm1oa2FFQ0pRTWZ5czZCdVcxTkhhdlp4eUlPeDNHRDFnVFk2RWR4MzdrejA?oc=5"
-  },
-  {
-    "id": "news-1yd99zt",
-    "t": "2026-12-17T21:05:00",
-    "type": "news",
-    "auto": true,
-    "title": "Carolina Hurricanes NHL Line Combinations",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLb3htczhMZG1VZzJJNkJaNlhGdU8xelFRalcwTk9rZ09IZHNVYXZvXzd5d3M3dU9rYTBjQ3ZJNHRveVA1NDVrNUtDOGNEUG5UU2FQQk9TVEVpVHpYZ19yN1YwLUVsWUJQZjZfTVZWdDR0QlNjZ0hkYVNTOGRPQQ?oc=5"
   },
   {
     "id": "auto-rem-8476422-20261114",
