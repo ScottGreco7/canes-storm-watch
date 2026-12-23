@@ -1,5 +1,53 @@
 [
   {
+    "id": "news-13llz8k",
+    "t": "2026-12-23T21:21:00",
+    "type": "news",
+    "auto": true,
+    "title": "The top 5 NHL goaltenders of 2026",
+    "body": "",
+    "src": "Daily Faceoff",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNb04wcldyQzNZeUd4QWJaejl3LW5wQUxaNGZTeFpFX0kzWGJOV1hXNWFWNkdvbFdyZVFoc0lHWWpybnk3S1daTmJMN2lkMlNxeW5YbEhvSnc1eWZTNW1lU1luS3czNTR2ZWVSQnRsdjJsc1JSOVEzWHRnZy1WZmtsdmxtM1ljd2ptbE42YlRhd2kzWWZzcFdSWFlpaWN4bEVCTzFBcHduRWI2bjVVbGRIS1NzSGxLNGw2Yi10eE5BU2xhWWE5OER0Ums4RVlURWJCV0lmX0dXbmFiTXg5dC1zWDBhTTNvR0dWWGh0bjVzU00zNnB6RU5jenp1b1dhR2xIRmc?oc=5"
+  },
+  {
+    "id": "news-bv6q05",
+    "t": "2026-12-23T18:00:02",
+    "type": "news",
+    "auto": true,
+    "title": "SIF Announces Roster For 2027 World Juniors",
+    "body": "",
+    "src": "Pro Hockey Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeVBvVlZvVlVkMUtiSXJtTzJnOXNFUUtER0t0SlJVWXh1Rm1QTGE1cEFJcnNIN3J5YXAxMVZaUC03RFlDdHhYSlp0cFQ0MjhTNkV4OUhQQlJkQXpmSmlfSk9qb0x0elNmMFkxZm1pUE5MUlp4QlM3azM4Q3U2YzN3SDBJNTdpRmdxYXVsa3hkazRJQQ?oc=5"
+  },
+  {
+    "id": "news-36x04w",
+    "t": "2026-12-23T17:00:00",
+    "type": "news",
+    "auto": true,
+    "title": "USA finalizes 2027 World Juniors roster after making final cuts",
+    "body": "",
+    "src": "Daily Faceoff",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ1V6VzVhNmtGQkUxcnBqWXQyWWNzOFloQnBrX0wtNU5wSUtSNllEbGp2ekFHTE5XQ3h3UGxyaWx0QldNX19MU1pDNmYyMWlUN25XOF8yX1dMQ3Y3cU9KZ3ZmY2IyT21ZMmdBUVJMX2xoZFBJNXQ5VUlwUUxmVHlRNjh4NEFZeFdRZDBuT2xsQkEwWDJnZ1pIVFhWTnY3eXAtbmZEZ3Y3eHpwM2RDcVI4Mzdjd0pEY3VRTlY0?oc=5"
+  },
+  {
+    "id": "news-1t8k7xx",
+    "t": "2026-12-23T16:11:03",
+    "type": "news",
+    "auto": true,
+    "title": "USA Hockey Announces Roster For 2027 World Juniors",
+    "body": "",
+    "src": "Pro Hockey Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPellzZVFDT05DYmU4MXFVSFpNZDYtRm1BTVFiLUtSN29MaG4xR3NMSTdVVGh6R21yRXcxWXRQWExibGFQak1LRnFaOF9HdDdNbHZYOW0tVzJvMERrT3BkNHV5T2ZFTnR4dXpjVFNBWDJuQ2N2c1JJVU1GN1RnM0NwRFBJbGZjY0padGgwZmpXVnhWN3BsTGw2di1R?oc=5"
+  },
+  {
     "id": "news-1urimcw",
     "t": "2026-12-23T15:06:00",
     "type": "rumor",
@@ -10,6 +58,18 @@
     "out": "",
     "players": [],
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMXEtZENLOFNPRVJYaWUyOWVMSlpQbnROSFg0dUJuclo3YlM0SFl4UEl6bDlhVk1kQlNTN19VcWNHQ1k5RWZnREROcWdRM2ZmWGhMWE8wZW85X053YWFmZUV3WUw0aGwwYXQ5QU5XWllVVHZmV2hBVTJKb0tUUHh6QnZESQ?oc=5"
+  },
+  {
+    "id": "news-wi9d9f",
+    "t": "2026-12-23T14:21:00",
+    "type": "trade",
+    "auto": true,
+    "title": "NHLTR: Red Wings Trade Linked To Senators, Mammoth",
+    "body": "",
+    "src": "NHL Trade Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mT2Q4anc5NlNGUU1ua0dBdk1RUlBqSUZ3aTRuSVdaZXl1aUQ4UFNYbUE5MGhYdTdsNU5XSksxdEd0bTVRSDdMR09GYTZWbXZGX1JJT0Fyc2FFUVhtdUNLc3RBVlZoRXFfUExEMVJNbzVRdEgyRVp4WXhlQ21wQkE?oc=5"
   },
   {
     "id": "news-dhj8g8",
@@ -46,6 +106,18 @@
     "out": "",
     "players": [],
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWDBtQUpjYUxrbndzdUoyUVBEdS0yZVN0UXkxcUlEdFdkdTRtVlZ6cy1VZVIxMzdyUkxlNWxOTzlwOVBkRU9CMWRsaEU0TzVGY0t0OFlQTUxkZmRockZEa2JkeHdiX09NR21yTHdlYmF0VG03aHBPOF82eWU3VmdOQ0dwLUVYLVJiOC1BSXRtOUVab2hHT3BheXlYSjRkSG9m?oc=5"
+  },
+  {
+    "id": "news-11ykckj",
+    "t": "2026-12-23T12:41:00",
+    "type": "news",
+    "auto": true,
+    "title": "Report: Canadiens & Bruins Have Discussed Pavel Zacha Trade",
+    "body": "",
+    "src": "NHL Trade Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0g3UzRNYVJQTkJ6UnNpNkh5aWR0T1pZN2JYLTFQYzBtSUU5eTBRdnltLXRjYmQxMFkwMWdtR2pOYkgxeXRvSmZ6Y1d2X1NWcG1iRGpjZzRoQWM0NkJ6N2RpYnhLWGpsMV9oMi1kaGN6c3pEaERCejhVWGRySWFrblo2dHR6QWkzbmVtZk9ic0ZWMmc1dF9R?oc=5"
   },
   {
     "id": "news-1ew9biu",
@@ -300,6 +372,18 @@
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGxWSlp4NnJuWjNBQURPRUdxSmZ6RkRNWEVLbmtNeDZtZ1ZHa0pTOE9VcVBNTDhnb3BJeG51cmIxWks2ZWRKX0xQU1NsODJnRUd5VW5FRkdZUjRSQnZzeUZlYnc2WVhWMlhoN0ZLWDBnUFp1YTB4bkd3SnVTZmZXOHdncHdXb0E0a0tXXy1MTzRrb3FFcnkxZnFhMFVJQQ?oc=5"
   },
   {
+    "id": "news-ba15t",
+    "t": "2026-12-22T13:53:00",
+    "type": "news",
+    "auto": true,
+    "title": "Report: Kraken Debating Trade Of Jared McCann",
+    "body": "",
+    "src": "NHL Trade Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLXFJTVBFazJXVVR4NFAtSzB3dlpFUC13SzRaSXhTZ0ZEM3FySXhELWdSWE5KdDEwdnBoSG9uOWVPTkxpblNrRUhOckY0TGNVb0hVaC0xUkhpTFl1WE9HX00zSUpKNEx5d2xNanlobVduakpZVDM1Mk4wZW5DWlhUUTUzd0k5SlJZT19naw?oc=5"
+  },
+  {
     "id": "news-17ouiit",
     "t": "2026-12-22T13:43:00",
     "type": "rumor",
@@ -394,90 +478,6 @@
     "out": "",
     "players": [],
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeXlkVUQzMWdrNnlYVWxNUVJ3bWFNOTdNUE9UMmJfNzNVanF4VTFJbmdxYVpiUVlkc0ZCREF1Z1JaOTRkTnZOeXpUdWVBa3gxbzE1Zm9DNm1lOFl4SHlQRzE0N19rYXlsWGRudEFHajA5bmtjSlVmRzA3djZmWDZxc0RqODhvSlJXbG9JYng5RU1tNHZ0VDJWNlV3Zm1rd185QUppV2VzYXJnSW9oMVlOdmtMbkE?oc=5"
-  },
-  {
-    "id": "news-1g76fgu",
-    "t": "2026-12-22T00:51:00",
-    "type": "news",
-    "auto": true,
-    "title": "Hall of Fame players are rare in Raleigh, but one goalie briefly called Carolina home",
-    "body": "",
-    "src": "Cardiac Cane",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNGViTEF0cUlZd3BpMmJtVkh6WXFDVWdtMFRmTVpxWGVkYU1ZTjgxZGZOUDk0WXFPZmdkSWROUTRHOXh0NkJrYWlSU2pQU1lPLVZEcWRNRjNHajlic1NNbGc4blF4c21IVURuUEpfcGlYQk1CbkI3bjV3Ym9SMHpod25FbnJLOU1sa0kyYWtJbEN2aTh4QkhIT3M5RzZheDNJNDNZT2NtNDhwNTND?oc=5"
-  },
-  {
-    "id": "news-6omx9k",
-    "t": "2026-12-21T23:33:00",
-    "type": "news",
-    "auto": true,
-    "title": "The NHL Matchup Report: DFS & Player Prop Analysis (December 19)",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLWZpT1ZFYnBlSGhqWVFHdDhtTjdNS0NNN0ZxZjNsekFvVVExR0RPSkxMWVM3M3U1S2VnY3lweEpqalB4b28yakVjb1VUZlp1TmZZWUVMLUd3ZngxQm1qS1JSTTA0TmZtN3ljM3NEdWJ3b283eWYzNjJkc2pnSW9DNEdpOE9kY3MtMXlZQmgxdkdIdkd2czV0Xw?oc=5"
-  },
-  {
-    "id": "news-erhg0",
-    "t": "2026-12-21T23:32:00",
-    "type": "rumor",
-    "auto": true,
-    "title": "Report: Oilers Linked To Erik Karlsson",
-    "body": "",
-    "src": "NHL Trade Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUnVla0hZb0NjeS1pekxITjI5bzFPVjk4dlAzazVZSmQwVEt5eE1GMU9nYkphQThOXzlkamdUd1BLeW5peXZla3R0ZWw5VGlEbGp5aDFrdzctaVBTZHFFcEYtQWJCS1hzYldtYmR3SGFHeDd5dUkySVM5Qm1DM1lGV3ZfSW5NbXM?oc=5"
-  },
-  {
-    "id": "news-1yd99zt",
-    "t": "2026-12-21T19:54:00",
-    "type": "news",
-    "auto": true,
-    "title": "Carolina Hurricanes NHL Line Combinations",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLb3htczhMZG1VZzJJNkJaNlhGdU8xelFRalcwTk9rZ09IZHNVYXZvXzd5d3M3dU9rYTBjQ3ZJNHRveVA1NDVrNUtDOGNEUG5UU2FQQk9TVEVpVHpYZ19yN1YwLUVsWUJQZjZfTVZWdDR0QlNjZ0hkYVNTOGRPQQ?oc=5"
-  },
-  {
-    "id": "news-1yw4fi1",
-    "t": "2026-12-21T19:33:00",
-    "type": "news",
-    "auto": true,
-    "title": "Columbus Blue Jackets NHL Line Combinations",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSXNzMGVSd3R6T3Y5NFctWFpIZnhUOF82TUpjdWF0QlhncUlLRjVvMEQ3c1pucm1xdDJYNlpvN3RMWWlvOU9FcTFKVTF3SjlFT0tZOEJweS1CakdnRzFvRlF0elVmZFp1Unl4LUozcXZyU09aOTlkdVlLMGkxQWlXeQ?oc=5"
-  },
-  {
-    "id": "news-1jf7cfy",
-    "t": "2026-12-21T17:30:13",
-    "type": "signing",
-    "auto": true,
-    "title": "Jets Sign Morgan Barron To Seven-Year Extension",
-    "body": "",
-    "src": "Pro Hockey Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObUNSS2pwYXlNN0dyc0ZmeWZueGdmd0xIN25lT2JBUEFwSFhzcUw5VWd3eHZhVmktSlVoS1ctYWdNX2JUYUZtWEZ4WGR0MVA2S3BzNzhpR0RubkYtZDd4Z0xqdVdzWldyTlRsNm5DQU5ubWhkM1hMTXlOTkx4TGRReUl6U2ZYVnhNNWdsRVphLWJSZnJ5Ny04RF9Mcw?oc=5"
-  },
-  {
-    "id": "news-1ummhtm",
-    "t": "2026-12-21T17:17:00",
-    "type": "news",
-    "auto": true,
-    "title": "Oilers activate Mattias Janmark from long-term injured reserve",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN0MyaGNRMVZVeTNaTWZVcjRkR0pnUGFqWDFMUWpvdHR5TUh6MlZUMUxfdjBqZEI1UV95dDRVSHkxb05mVV83YWFYS2p6VUNsZWRtNG1yT0RFUzlrWmVZUlIxOGQxNVkyYzh6aTREN3kwRXhDTjdvemFXSVRJSjl3V1A2SVZmcTVLdjN4ZHlPSjcxbjVFT2oxRHF0SXBZY1lablFnYm1lV0NpNFRENVRCd2FmOUFTYjBVYWF3bzRn?oc=5"
   },
   {
     "id": "auto-rem-8476422-20261114",
