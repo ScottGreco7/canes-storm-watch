@@ -1,5 +1,65 @@
 [
   {
+    "id": "news-1ncrs3f",
+    "t": "2026-12-31T22:45:44",
+    "type": "news",
+    "auto": true,
+    "title": "3 Things the Hurricanes Must Get Right to Keep the Cup in Carolina",
+    "body": "",
+    "src": "Heavy.com",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ3l4QTBsZzFVdlVEN1FKVGtWZm5QSmRBSElqbU04N2hPRU93UDQ2cGlqekUwalpvVi14MXZpOWNmVmE0WUJVeWRFNTZESjhjT0lDalNPVGdxVVZVRjNnQVJ4R1hxZDlrM0VVTlBCOGpRWm41QTJJLWViMGxCSllWbUF1RHJDZlhWVHlkUkVudmNKc0NzM0E?oc=5"
+  },
+  {
+    "id": "news-1ot09ys",
+    "t": "2026-12-31T18:08:00",
+    "type": "news",
+    "auto": true,
+    "title": "Who are the leading Jack Adams Award candidates right now?",
+    "body": "",
+    "src": "Daily Faceoff",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN3hmMzNCeTJXTnBaTWNtZWZGYV9BR2dOWmZkSkFDclRfRjB1ZUFNRkp1N1NqaUU0bXVrN0JIY184V2hLSHBHRkxmVm9ZYTFmQmVhd3g0RFhrcDJJR251OEFuY1pzX0Z6WHRmR0s4LXRiOVdhN29XZkdHLTFKbUZnTkZVOVBBZFNNX3NVanFfRVZUdnNaU2lVRVpGdVJReURzeWQ4V2VzS0hFc2lNRkZicDduMHpCeGRTRm9aS21oZFpNZ2RURHJLLVZCRGlaLXhWY1BkaWVn?oc=5"
+  },
+  {
+    "id": "news-1je4lsf",
+    "t": "2026-12-31T17:43:55",
+    "type": "signing",
+    "auto": true,
+    "title": "\u2018CANES SIGN LIMATOV TO ENTRY-LEVEL CONTRACT",
+    "body": "",
+    "src": "CANES PR",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MUGpQblNTX3RZRHBPVGpZTl9odEYyc09zT0FiREd3WFYxYy1lT0RrVVVxNkswdUV0eDVEcWdzUm1BdUxpOFpRbzZJOXpkQmtES1VmLVBpcUxiSTJOczVaR0E5S1QwZ0M0OGNKWU5malNTVW0yVHFGaHlvVGtZU0k?oc=5"
+  },
+  {
+    "id": "news-1g2u7dw",
+    "t": "2026-12-31T17:25:26",
+    "type": "news",
+    "auto": true,
+    "title": "Nikita Kucherov Trade: Which three teams make sense for the two-time NHL MVP?",
+    "body": "",
+    "src": "DAZN",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTmlLZFVfY1BXU0pINFd5WXktWUlOYXhHN3IydTVsZ0xNRFF0Y3duZkxDYjFEX0trZjNkRloyUzJnZkk4MTNGRUwzRlJ0LUk5MThveHdWck1wWkJTT1p5cGw1T3pMWHRBMVBQZU1YbGVuckY2UUxTZ2MxOTExa2ZCLWcwcldjNlpHWHpYa0dWeGdCT1hjUjlLcDNHdTlGd3k0TFdBU2JjS0UzWU1xRnh2R05MX0NEV255NXVYUTJTOXFiU0hfMG1uTXNOQ1RvYmRDZXc4aTJzRnR6cjJWR3B1MHB0S0RETnM?oc=5"
+  },
+  {
+    "id": "news-6oyyze",
+    "t": "2026-12-31T17:20:31",
+    "type": "news",
+    "auto": true,
+    "title": "Nikita Kucherov Willing To Wait Out Season, Not Seeking Extension",
+    "body": "",
+    "src": "Pro Hockey Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZEw5S2RKeEFTdDRDNC1JNzZJNVBnZG1jRml2M3BkejBWYmJaQ0lZU3F0djdKRHFXS3kzWTRVb1NQd2I4NzRWMkV5cUhNT01LWUgwR1RRX2pteFFzVkJiRUxrNS1TR0xVbFlVTi1fQUdoSXhxYWUxdkJ4Wl9aZ0NGMWk1LWxaUWY2VUYtTzlNZEN5MmVXaG9fR0hSUGlyUUwtLTVRbTBGc3RDTjFIWGc?oc=5"
+  },
+  {
     "id": "news-1ahm568",
     "t": "2026-12-31T17:17:21",
     "type": "signing",
@@ -12,6 +72,18 @@
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ08tS0ZvTkdsMnBIaGNxSlMwYklyamM2WTVOS1ZaU0lmX01iUHpGTTNCM2xtYnNhSHhrSUhzVVpiNVV3aWhXdXR1SC1rZWZielpHdWVDbHBtQktYTUpOY1hzT2hEaUIzaUZpalNJcklRZENPam1fLW9nYjVDWEdPM2JYTlEwNkcyMU1BZVU4YlVlZG95WGdOV3lDQlBGenJSNzE0Q3Z5ZE94MWFVUGo3Sg?oc=5"
   },
   {
+    "id": "news-152q3la",
+    "t": "2026-12-31T15:34:00",
+    "type": "news",
+    "auto": true,
+    "title": "Report: Zach Werenski Unhappy With How Trade Saga Played Out",
+    "body": "",
+    "src": "NHL Trade Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODR3VEljSUM2QVBuUHVZeGxOT0F5b0JtbG9HSHhJOFBXaG1mckJ6T1FXd2Q4MmJiQkNKRjBJcm5sV1o5TEVDd09yWjJ2UGltUFRPYUhQQUFIbUtIamwxLU0zbnhWeTZDTi01Q014MmVLTHJnMFB0MzBHLXAzdGYyRG53MWdoQTZheXI0MmpfYmZsVlVfS0tnTTk5Yk0?oc=5"
+  },
+  {
     "id": "news-ri7r49",
     "t": "2026-12-31T15:18:27",
     "type": "news",
@@ -22,6 +94,30 @@
     "out": "",
     "players": [],
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkFYVUZVd3RRSEEwQ2lhaEl1MC11SWxqVjBuZ3R2bDlJOVhGaWU2UnVSUmF2bS1tRS1XTWhDaWtOMktMRVdndEU5Mk9RQkdGdW9mb1pnRkpvZ2dKRldfQzBpLXRpUzR3bXlnQmpaYk02RFdVaG0wTlVsVWlCLXdTZDNBX014LXZMOWNnNnhLM3ZaU0pwc1E4ZlJpNFBKRnZyZ25FTHIxQzNOMEE?oc=5"
+  },
+  {
+    "id": "news-9kzvk4",
+    "t": "2026-12-31T15:05:41",
+    "type": "signing",
+    "auto": true,
+    "title": "Hurricanes sign Kurban Limatov to entry-level contract",
+    "body": "",
+    "src": "Daily Faceoff",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeGlwMHNmbTVXTzhYMFpyM0JHZmZ6S1hhaFEydFlUQjlwNE85WWJ2Y2tmYjhkTUJ5VG8xUTNBZVppQXYyaXF6V3lNaE9QQjh2cjJBRnhidFZZZ0xFYW1xQ00tMXF3ZVlyVVpMa3hKZ1hZZzd6T1VxbjMyNkZQMjQ5c3pfUVFFX1FHSkd6SEduSU9DUGhPOVRCZ3FMWmNmR2Uxc0dDZmgtd2RETnI4ZEhVdFJEMk56b0dhX0lxYTh0MFAzT0lWbWhHVmFSSHpyZkF0?oc=5"
+  },
+  {
+    "id": "news-172gb4f",
+    "t": "2026-12-31T13:45:06",
+    "type": "news",
+    "auto": true,
+    "title": "U.S. Collegiate Selects beat Fr\u00f6lunda to win 2026 Spengler Cup",
+    "body": "",
+    "src": "Daily Faceoff",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSXBxdG1DbTVNRzhydVJISmNzeHZwdHM4Q1M0bE4tTUxTeEtjUGQ0X1lLdTJpbVY5aFBnazNXVUUxT3NCT1I1TmFIbFJrN0I1UHEya1d3YXpNQnBoM2cxcEc4UHR0ZFdpN09OQlE5bUt3NW0tQzVDNVdvMlU5RUFXaVI0ZzZOcEZNSmYwTlkwdWV5X08zMEFmLU85eElPbmJtTE9LdXBtS1BuTS1jTzdIbXlBNkxWdGswdm5qb1hfUQ?oc=5"
   },
   {
     "id": "news-7z8k4e",
@@ -216,6 +312,18 @@
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdEVfdGVXTmp6RWdmdmwxX1VPa1d5NzZSZWFHdExFWTNQVmNyTWVZZTVFYzdhekZXVWdqWGVVMWExMW94cDRKX3ZaYnpjbVZKVk01UFZqWE9VTzhQQnNXaHdwQnZTWVRwVDVvemRkaHg2VTRKTUdjd0ZZTncxQjc2a3dqeENnakJxY01wYlNSMGEwUWxValdWc1lacw?oc=5"
   },
   {
+    "id": "news-1sw74ko",
+    "t": "2026-12-30T20:28:33",
+    "type": "news",
+    "auto": true,
+    "title": "Sometimes the Carolina Hurricanes need to win ugly + Wolfpack basketball fails on the Quad 1 quest",
+    "body": "",
+    "src": "99.9 The Fan",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVk5T1VoNEFQZXU0b2tJZ3YyaTdCTmtHYjM2czBiN0lmNi00TUFndmxYUnphVnA0NzVwLUhwWmJQYVRLNG8yWjNhb0VsWjJJYkVLZTBCYUlRWWtVU0RUUmc1R0l2aDF4c1l0Z3YzbmZFR3NiY0pKQTFoMFZiTnhMSjVIaUQ1TVVvTE01RGtLSGxZdmhobXAtUW1NeDRIVFhuZUFsN2lBMVlFNW5lQzZBcVVsU0M?oc=5"
+  },
+  {
     "id": "news-plg65t",
     "t": "2026-12-30T20:00:40",
     "type": "news",
@@ -370,114 +478,6 @@
     "out": "",
     "players": [],
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjk4R2hEYXFibjh3LXJqLUVVSWZiN0JIOHhTeklFLTJ2MGV0bjhVZ3J5Y1FNQzg5Z29MYUR5VXkta2VQdkpiWmtXOG5wYVpSRTNCSXhRUjE0cWtYUjYwZ1V0TXcxVzZoOGw4MHdJdi1EaGlRUnZNM2RMaUd4UG9MYko5SENBUQ?oc=5"
-  },
-  {
-    "id": "news-133kpk8",
-    "t": "2026-12-30T00:43:12",
-    "type": "news",
-    "auto": true,
-    "title": "Claude Giroux Earns $500K Performance Bonus",
-    "body": "",
-    "src": "Pro Hockey Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDVqVWVLMUlZSC1JTUxiR08xRVVOQVVhRHZweGVIRVlHMTdtZDV2RnRmOXBKRS0zT3FEai1CSGNRbGlSQ3JNeThLclhKYUEyNkJjNkYtWkFMLXlOYVJfcHNWcVlSbXJyWWxQRFdGdHNBeXI1bzlRbHRmbTAzRnRiRmNEd3dOSGlCMUE4VkpKdWs?oc=5"
-  },
-  {
-    "id": "news-1tihml1",
-    "t": "2026-12-29T23:57:00",
-    "type": "news",
-    "auto": true,
-    "title": "Former NHL Coach of the Year Offered To Coach Maple Leafs; They Said 'No'",
-    "body": "",
-    "src": "NHL Trade Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMmxmNkdBd1hUZzlPQ3ZkUDN4Z1I2d2hUY3ljaERGV0I2YW1FMDBDc0xaR1RRdzczUkEzUnZPUnlxTjRNRFVPU0hIek05SEJDZk9WNHdJdEJWZ2xWZWk2eVJ3cE1RN1NSdHh6RklyMC14aHBXZG5mc3M3LUoxc0UwVzFlMmc?oc=5"
-  },
-  {
-    "id": "news-uqheir",
-    "t": "2026-12-29T23:44:00",
-    "type": "news",
-    "auto": true,
-    "title": "Pittsburgh Penguins NHL Line Combinations",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3RERXZU9NQmt1Q3pPSDFqTzllc0E3MEdPXzVyV3VSQU9mMkV4b1BOcXBNLW5iakNKSTM1Mm5rZXZXbkgtUmFGTG5ZYVIzUFdxeHJZZ2tDSkhSUUEtRWpiT0JPOWZwenFjdFhTeXl3NmVsQS1yVlRXOTdOd2xFQQ?oc=5"
-  },
-  {
-    "id": "news-6omy09",
-    "t": "2026-12-29T23:17:00",
-    "type": "news",
-    "auto": true,
-    "title": "The NHL Matchup Report: DFS & Player Prop Analysis (December 29)",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRFdidHpyTWV3Zk9KV0Q2SG0td012NGRNQ3llQjRxSkt5emJ0UVRONnZFdVg1dmNveUVqcmRMME5mV2xqSnlpaW1teXpjQmd5d2gtaXd6OUstMW5kOWhQREVObnRqMzJlYW0wM2R1eWhEaVJhOEpFM0JYX21CZnpST1lsanNMcm15dVlVSUxTcUFQZEYwNWYwcA?oc=5"
-  },
-  {
-    "id": "news-1gtkf5k",
-    "t": "2026-12-29T21:00:00",
-    "type": "news",
-    "auto": true,
-    "title": "Which teams are worth buying stock on this season?",
-    "body": "",
-    "src": "Daily Faceoff",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMVRrZkdMbVFmVndQSF84aFZhSXo5aXFpeFR4RVFodV9mcFpMdVdVMUQ0ZklPcDByYV9iU2hpN25lXzY3QU12bFpTTVlKLUlvR19tbk5zaENBLXdwZVg2VjlkV1hGeW1TczY5X25Zd2pHek8zV09GRWdHcVVzVGlyaGk2TGdvOXNtWUxtVEdVSnk2bVpHcW1xRGFnVFNkOUFaSVRDOHZDMjhsU2VUc1puVVc2UDRXY25VUHA0?oc=5"
-  },
-  {
-    "id": "news-9l33ln",
-    "t": "2026-12-29T19:56:49",
-    "type": "news",
-    "auto": true,
-    "title": "Another beatdown for the Carolina Hurricanes over Tampa; Bowl season continues in CFB",
-    "body": "",
-    "src": "99.9 The Fan",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdy15RURMaEt0Uk5sZnpEVGpEZG1LcnBCWGJXQm4yUFE1eElvSExOVEJDS3U1S1NoZ09EQkozMVBJcDh3U0RfdEZkUlp0cGdWUEw1a3VDb0k1THRIdm1nM29XRTV3ZEszQVA0eEE5TXlzck00cUNUNWg0T1lMUTVvSVh3Z3lHbXM5VFpyZU9POFZtV0ZqeU5neUZud1hBLWttblFPcF9sX0VwZ2ZjQkZ0U3FQV1U?oc=5"
-  },
-  {
-    "id": "news-106rfc9",
-    "t": "2026-12-29T19:33:18",
-    "type": "news",
-    "auto": true,
-    "title": "Avalanche To Activate Josh Manson",
-    "body": "",
-    "src": "Pro Hockey Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOUM2RUVIWVRDa3BQTHRoZGQzYTIyVFpacXpUNHotcWhieDEzVktSOHR5emlEM0lsSVcwM1VLUmI1NlNPUVFzYUxxNlVycjV6NDZidUlfVVVuRlJadktrUXFSZndUengwZHhBanh1ckU2RjM4MG03TFhfQmxXYWJpekNmUE8?oc=5"
-  },
-  {
-    "id": "news-bf48m0",
-    "t": "2026-12-29T18:40:00",
-    "type": "news",
-    "auto": true,
-    "title": "Nicolas Deslauriers Trade: How Carolina's Deal Paid Off",
-    "body": "",
-    "src": "Inside The Rink",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSnU5YndpNFNaVnJ4UjVLaVd2dWk5TXpiSkZQVFB6NTh3SUY4RHRPX2pqOFJxVzVmcl9lZVVZajJULTZ3dDdHbUVYS2txQXNwcUE3Q0VNOGJtRDBVb2Z3Nll6QVFXRGVYMDNoV1JUVkhxS09HcXpOMkZEc2t3RENYWDZXYl9NNkwtOEs5clZsRWotZDk3c2ZIdzBHaw?oc=5"
-  },
-  {
-    "id": "news-39ug9j",
-    "t": "2026-12-29T16:11:00",
-    "type": "news",
-    "auto": true,
-    "title": "Report: Wild GM Bill Guerin Will Call Maple Leafs About Auston Matthews",
-    "body": "",
-    "src": "NHL Trade Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSUR6S3VNTHRSQzUyNXVtWW9vWVllX21zcW53QXNaZWxoTjJUcWl1YWRkcWwxWFBjdU9USVBKVFFRdUxlRVd0enFoRDd1WEo0SG5pQjQ2SHJRanVXSXA2VWpxNVYxSlNKUkxIUkFWS2lKaDAtTnl1MXhwNU5EQk9jV1dlc1p5QQ?oc=5"
   },
   {
     "id": "auto-rem-8476422-20261114",
