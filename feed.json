@@ -1,5 +1,41 @@
 [
   {
+    "id": "news-1v1xjjl",
+    "t": "2027-01-01T18:35:09",
+    "type": "news",
+    "auto": true,
+    "title": "NHL Starting Goalies - January 03, 2027",
+    "body": "",
+    "src": "Daily Faceoff",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mUzNuTDBGT3M1OFlTU3BVTHltNVdwd255b0ExM0xfSnZjaHdOa3FXX1JlWjl3UGRNQW40SEFNeHVNTm0ySGJFYTdBNDZEVi1UVS1yVFVBTXJKZFN0SkVLN0Y5YV94Qm8?oc=5"
+  },
+  {
+    "id": "news-1rhrh3g",
+    "t": "2027-01-01T13:19:00",
+    "type": "rumor",
+    "auto": true,
+    "title": "NHLTR: Sharks In Advanced Trade Talks",
+    "body": "",
+    "src": "NHL Trade Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUDQxWlM4b2VHNG5scWJGM05Rb29XSnN1cXVORkV1a0RSZkVIY1MwXzlQUkJmZTl2S2ZCV2dSZDZoVHlWNW9sOVVsNm00c2Y0YVJ6NDdPemc2SjZpS0RNRFBZOFhYSzEtQ3BGNlFiLUdWM0lGOFY1U1JzQzRVT1d3MC1XWk5JUQ?oc=5"
+  },
+  {
+    "id": "news-1g6eovj",
+    "t": "2027-01-01T04:18:00",
+    "type": "news",
+    "auto": true,
+    "title": "2027 World Juniors: Wyttenbach, Berchild highlight top standouts from Sweden vs. USA",
+    "body": "",
+    "src": "Daily Faceoff",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVC1ocFpIWmxUcmYyazZkRzRUVGxPUUE5VURqZlZzaFdCd1N1S0R6bGtDdUYxbHM0cGZTdUlzVHlLRDZxRndNSk5SOGpUVEx0clByT3ZWVEpCQVRnQzR1OElvaHRfT3RIbFFhN2NHMF9oYW9LMTV0cldvSFZqUm5pOTZBR21sUF8yQkFWWjl0bzFGMS1uYUhYYTlnNA?oc=5"
+  },
+  {
     "id": "news-1w24hep",
     "t": "2027-01-01T00:32:00",
     "type": "news",
@@ -46,6 +82,18 @@
     "out": "",
     "players": [],
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ3l4QTBsZzFVdlVEN1FKVGtWZm5QSmRBSElqbU04N2hPRU93UDQ2cGlqekUwalpvVi14MXZpOWNmVmE0WUJVeWRFNTZESjhjT0lDalNPVGdxVVZVRjNnQVJ4R1hxZDlrM0VVTlBCOGpRWm41QTJJLWViMGxCSllWbUF1RHJDZlhWVHlkUkVudmNKc0NzM0E?oc=5"
+  },
+  {
+    "id": "news-4r6lkd",
+    "t": "2026-12-31T20:51:00",
+    "type": "news",
+    "auto": true,
+    "title": "Former NHL GM Reveals Maple Leafs Firing Hiller Decision Did Not Come From Chayka",
+    "body": "",
+    "src": "NHL Trade Rumors",
+    "out": "",
+    "players": [],
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUHBPcFhpR2tjZ0ZwVEh0dkpwcGJLX1B3TXA2cXozdEtlRXkzR3FERXJ5VUw5VXl5Y0xjb1VadDFZb2R4LV9tR21ZSUhoMGJUTE9PZUJoQnROVmpqZTRVOFM5SXU1c3huSjY1R3pJUkFFLWowMmxOWVpPQ2hUWnVXR2lR?oc=5"
   },
   {
     "id": "news-qnon0z",
@@ -430,54 +478,6 @@
     "out": "",
     "players": [],
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAyOHhublNzQWt0MGFvQllZaHZ0OHp1SWU0NThwLWZYeThPSnpwMXRjeUVpQi1xTkI1SHZHV0dqQURoMHBCZUI4NnlXSnpuTHZKOTVoQVFrTWpSY1V5VHI4aThYRmpqcDZNcmJNSmRqejA5UEMxQVliRTJBNFdvdw?oc=5"
-  },
-  {
-    "id": "news-bd1jo8",
-    "t": "2026-12-30T18:00:02",
-    "type": "news",
-    "auto": true,
-    "title": "The Next Generation Of Penguins Is Starting To Arrive",
-    "body": "",
-    "src": "Pro Hockey Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLVZBRDM3d2NBSnh1UkdFbC11XzczOGNIbXNRT0NUX3kzYllBWHN0Vk1iXzI4VG9oZ3hYRkk0Q2tuRkd2THVseUxtUG1IanUybEUwakpiWjBtYVdxNFJzMW1jR2VfOGl0eVgzZDZ6WTRDWG0tdVlpMXlPbExmWm1zS1o2TmJ1YjNaeFN2cl9sWDRHNVQ1dGExaGU5bGhMZFU?oc=5"
-  },
-  {
-    "id": "news-lh59a0",
-    "t": "2026-12-30T16:15:37",
-    "type": "rumor",
-    "auto": true,
-    "title": "Oilers Recall Josh Brown, Place Shakir Mukhamadullin on IR",
-    "body": "",
-    "src": "Pro Hockey Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUjNSXzhncVZqU1FiNkpNVzlCWEFzQTZwRjgyNEVhNHNycmxGUWw3VmVfZ0RCc2haalNraElkWUlsT1pvZzBEVEtzMDNCZHI3Tk5PcGlndUtXbE9pVUs3MEpNdlpwVklXNlBJRm1wNVBWV0JHMlpmTEk5blctd0JtYXZxRkwwZjNMbmxFME5tWVZaUGZId1FsdkZvMmtraFB3M050WQ?oc=5"
-  },
-  {
-    "id": "news-1k0khod",
-    "t": "2026-12-30T16:04:00",
-    "type": "rumor",
-    "auto": true,
-    "title": "4 Oilers Trade Targets For The New Year",
-    "body": "",
-    "src": "NHL Trade Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNUhVX1JqQkRLRXhZMTZWaWNwcDhtdU12TW54d1hydVczUWRVc2pvWUlqaXliUkI5WkZJVDJ3aTl6bzB3UTNoMjdCRVhzbzdzLXZMWmxnV0tNMGkyQld2Vmt2UEVRSTZXVlVzcGl2WDFSRk5SakJjVGhKUVlhaEhTaVlHS3I?oc=5"
-  },
-  {
-    "id": "news-16hj1hg",
-    "t": "2026-12-30T15:33:14",
-    "type": "news",
-    "auto": true,
-    "title": "Senators Loan Carter Yakemchuk",
-    "body": "",
-    "src": "Pro Hockey Rumors",
-    "out": "",
-    "players": [],
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVjJBYlJ5cEIxOHhkUm9id2YxVUxEVmF1SzhnWFJEN0luaWRGTUFMZlZHZ3hFVktubC1NX1JKNHVtY1dteVZHMnRoTUlKSXdCSzlrR1VtUGxMSnJHQ05HWDBBeXZFZEJabVVMcThyTThqZjUtM09KT0NzUHk2cEUzVksyQQ?oc=5"
   },
   {
     "id": "auto-rem-8476422-20261114",
